@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pet Shop Online</title>
+
+    <style>
+    
+    body {
+        font-family: Arial, sans-serif;
+        background-image: url('inicialfilhote1.jpg'); 
+        background-size: cover;
+        margin: 0;
+        padding: 0;
+        line-height: 1.6;
+    }
+
+    header {
+        background-color: #ffb347;
+        color: white;
+        padding: 20px;
+        text-align: center;
+
+        position: fixed;
+        top: 0;
+        width: 100%;
+    }
+
+    header nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 10px;
+        font-weight: bold;
+    }
+
+    header nav a:hover {
+        text-decoration: underline;
+    }
+
+    main {
+        margin-top: 140px; 
+    }
+
+    h1 {
+        margin-bottom: 10px;
+    }
+
+    h2 {
+        color: #ff7f50;
+        margin-top: 20px;
+    }
+
+    img {
+        display: block;
+        margin: 10px 0;
+        border: 2px solid #ffb347;
+        border-radius: 8px;
+        position: relative;
+    }
+
+    p {
+        max-width: 400px;
+        margin-bottom: 15px;
+    }
+
+    footer {
+        background-color: #ffb347;
+        color: white;
+        text-align: center;
+        padding: 10px;
+        margin-top: 20px;
+        position: relative;
+    }
+
+    /* ========================= */
+    /*  (480px) */
+    /* ========================= */
+    @media (max-width: 480px) {
+
+        header {
+            padding: 10px;
+        }
+
+        header nav {
+            display: flex;
+            flex-direction: column; 
+        }
+
+        header nav a {
+            margin: 5px 0;
+        }
+
+        main {
+            margin-top: 160px; 
+            padding: 10px;
+        }
+
+        p {
+            max-width: 100%; 
+        }
+
+        img {
+            width: 100%; 
+        }
+    }
+
+    </style>
+</head>
+
+<body onload="saudacao()">
+
+<header>
+    <h1>Pet Shop Online</h1>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="produtos.html">Produtos</a> |
+        <a href="contato.html">Contato</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+
+        <h2>Bem-vindo ao nosso Pet Shop!</h2>
+
+        <p>
+            Aqui você encontra os melhores produtos para seu pet.
+        </p>
+
+        <img src="racaograndpluscao.jpg"
+             alt="Ração para cachorro"
+             width="200">
+
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Pet Shop Online</p>
+</footer>
+
+<script>
+
+function saudacao() {
+
+    let agora = new Date()
+
+    let diasSemana = [
+        "domingo",
+        "segunda-feira",
+        "terça-feira",
+        "quarta-feira",
+        "quinta-feira",
+        "sexta-feira",
+        "sábado"
+    ]
+
+    let hora = agora.getHours()
+
+    let mensagem = ""
+
+    if (hora >= 5 && hora < 12) {
+
+        mensagem = "Bom Dia!"
+
+    }
+
+    else if (hora >= 12 && hora < 18) {
+
+        mensagem = "Boa Tarde!"
+
+    }
+
+    else {
+
+        mensagem = "Boa Noite!"
+
+    }
+
+    let nome = "Paulo Ferreira"
+    let twitter = "@paulo_dev"
+    let facebook = "paulo.dev"
+    let instagram = "@paulo.dev"
+    let linkedin = "paulo-ferreira"
+    let sexo = "Masculino"
+    let localizacao = "Osasco / ADS - Universidade Mackenzie"
+    alert(
+
+        nome + "\n" +
+        "Twitter: " + twitter + "\n" +
+        "Facebook: " + facebook + "\n" +
+        "Instagram: " + instagram + "\n" +
+        "LinkedIn: " + linkedin + "\n" +
+        "Sexo: " + sexo + "\n" +
+        "Localização: " + localizacao + "\n\n" +
+        mensagem + " Hoje é " +
+        diasSemana[agora.getDay()]
+
+    )
+
+}
+
+</script>
+
+</body>
+</html>
